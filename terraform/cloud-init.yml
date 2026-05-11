@@ -1,0 +1,21 @@
+#cloud-config
+fqdn: "${hostname}"
+create_hostname_file: true
+runcmd:
+  - ['dnf', '-y', 'module', 'enable', 'idm:DL1']
+
+packages:
+  - neovim
+  - sudo
+  - ipa-server
+  - ipa-server-dns
+
+users:
+  - name: "${admin_user}"
+    groups: [ sudo, docker, adm, bird ]
+    ssh_pwauth: False
+    shell: /bin/bash
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    lock-passwd: true
+    ssh-authorized-keys:
+      - "${admin_key}"
