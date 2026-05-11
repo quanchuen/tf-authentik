@@ -10,7 +10,7 @@ You still have to provision the FreeIPA server following their
 [official guides](https://www.freeipa.org/page/Quick_Start_Guide).
 
 Due to prices raise on 1 April 2026 from Hetzner Cloud, I moved the FreeIPA 
-server to a local deployment. The is based on a snapshot of before its decommision.
+server to a local deployment. This is based on a snapshot of before its decommision.
 
 ## It creates
 
